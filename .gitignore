@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Environment variables / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Azure credentials
+azure_credentials.json
+service_principal.json
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Data files
+*.csv
+*.json
+*.parquet
+
+# Local logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
